@@ -101,6 +101,13 @@
     initGalleries(el);initReveal(el);
     if(location.hash){var t=document.getElementById(location.hash.slice(1));if(t)setTimeout(function(){t.scrollIntoView();},50);}
   }
+  var PIN='<svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 14.5 9 2.5 2.5 0 0 1 12 11.5z"/></svg>';
+  function renderRefs(R){
+    var html=function(L){return L.map(function(r){return '<div class="r-card reveal"><a class="r-img" href="'+esc(r.img)+'" data-lb><img src="'+esc(r.img)+'" alt="'+esc(r.baslik)+'" loading="lazy" width="900" height="900"><span class="r-tag">'+esc(r.hizmet)+'</span></a><div class="r-body"><h3>'+esc(r.baslik)+'</h3><div class="r-loc">'+PIN+esc(r.konum)+'</div><p>'+esc(r.aciklama)+'</p></div></div>';}).join('');};
+    var h=document.getElementById('r-home-ref'),a=document.getElementById('r-ref');
+    if(h){if(!R.length){h.closest('section').style.display='none';}else{h.innerHTML=html(R.slice(0,4));initReveal(h);}}
+    if(a){a.innerHTML=R.length?html(R):'<p style="text-align:center;color:var(--muted)">Referanslarımız yakında burada olacak.</p>';initReveal(a);}
+  }
   function renderGallery(G){
     var el=document.getElementById('r-galeri'),fl=document.getElementById('r-filtre');if(!el)return;
     el.innerHTML=G.map(function(g){return '<a href="'+esc(g.img)+'" data-lb data-cat="'+esc(g.kategori)+'" class="reveal"><img src="'+esc(g.img)+'" alt="'+esc(g.baslik)+'" loading="lazy" width="900" height="900"></a>';}).join('');
@@ -127,6 +134,7 @@
       applyContact(d.iletisim);
       if(d.urunler&&d.urunler.length){renderHome(d.urunler);renderProducts(d.urunler);}
       if(d.galeri&&d.galeri.length)renderGallery(d.galeri);
+      if(Array.isArray(d.referanslar))renderRefs(d.referanslar);
     }).catch(function(){});
   }
 

@@ -170,5 +170,35 @@
    "kategori": "tesis",
    "baslik": "Üretim tesisi havadan"
   }
+ ],
+ "referanslar": [
+  {
+   "img": "img/urun-cift-fan-yan.jpg",
+   "baslik": "Müstakil Ev Isıtma Sistemi",
+   "konum": "Konya",
+   "hizmet": "Isı Pompası",
+   "aciklama": "Çift fanlı monoblok ısı pompası ile yerden ısıtma ve sıcak kullanım suyu uygulaması."
+  },
+  {
+   "img": "img/urun-tek-fan-yan.jpg",
+   "baslik": "Daire Isıtma Dönüşümü",
+   "konum": "Konya",
+   "hizmet": "Isı Pompası",
+   "aciklama": "Mevcut radyatör tesisatına tek fanlı ısı pompası entegrasyonu."
+  },
+  {
+   "img": "img/servis.jpg",
+   "baslik": "İşletme Isıtma Projesi",
+   "konum": "Konya",
+   "hizmet": "Montaj ve Servis",
+   "aciklama": "Keşif, kapasite hesabı, montaj ve devreye alma hizmeti."
+  },
+  {
+   "img": "img/urun-cift-fan-on.jpg",
+   "baslik": "Villa Isı Pompası + GES",
+   "konum": "Konya",
+   "hizmet": "Isı Pompası + GES",
+   "aciklama": "PV-Ready ısı pompası ile çatı GES sisteminin birlikte kullanıldığı uygulama."
+  }
  ]
 }
