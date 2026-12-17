@@ -1,0 +1,174 @@
+{
+ "iletisim": {
+  "telefon": "0551 356 02 42",
+  "whatsapp": "905513560242",
+  "eposta": "ismailcomlekciler@gmail.com",
+  "instagram": "konyali.enerji",
+  "adres": "Konya",
+  "harita": "Konya"
+ },
+ "urunler": [
+  {
+   "id": "tek-fanli",
+   "seri": "Kompakt Seri",
+   "ad": "Tek Fanlı Monoblok Isı Pompası",
+   "kisa": "Daireler ve orta büyüklükteki konutlar için kompakt çözüm.",
+   "aciklama": "Daireler ve orta büyüklükteki konutlar için kompakt, sessiz ve verimli çözüm. Isıtma, soğutma ve sıcak kullanım suyu ihtiyacını tek cihazla karşılar.",
+   "etiketler": [
+    "EVI",
+    "R32"
+   ],
+   "ozellikler": [
+    [
+     "Tip",
+     "Havadan suya, monoblok"
+    ],
+    [
+     "Fan",
+     "Tek fan"
+    ],
+    [
+     "Kompresör",
+     "Panasonic"
+    ],
+    [
+     "Teknoloji",
+     "EVI (buhar enjeksiyonlu)"
+    ],
+    [
+     "Soğutucu gaz",
+     "R32 – çevre dostu"
+    ],
+    [
+     "Kontrol",
+     "Wi-Fi ile uzaktan"
+    ],
+    [
+     "GES uyumu",
+     "PV-Ready"
+    ],
+    [
+     "Belge",
+     "CE"
+    ]
+   ],
+   "gorseller": [
+    "img/urun-tek-fan-on.jpg",
+    "img/urun-tek-fan-yan.jpg",
+    "img/urun-tek-fan-arka.jpg"
+   ]
+  },
+  {
+   "id": "cift-fanli",
+   "seri": "Yüksek Kapasite",
+   "ad": "Çift Fanlı Monoblok Isı Pompası",
+   "kisa": "Müstakil evler, villalar ve işletmeler için yüksek kapasite.",
+   "aciklama": "Müstakil evler, villalar ve işletmeler için güçlü performans. Çift fanlı yapısıyla yüksek ısı ihtiyacı olan binalarda konforlu ısınma sağlar.",
+   "etiketler": [
+    "EVI",
+    "Wi-Fi"
+   ],
+   "ozellikler": [
+    [
+     "Tip",
+     "Havadan suya, monoblok"
+    ],
+    [
+     "Fan",
+     "Çift fan"
+    ],
+    [
+     "Kompresör",
+     "Panasonic"
+    ],
+    [
+     "Teknoloji",
+     "EVI (buhar enjeksiyonlu)"
+    ],
+    [
+     "Soğutucu gaz",
+     "R32 – çevre dostu"
+    ],
+    [
+     "Kontrol",
+     "Wi-Fi ile uzaktan"
+    ],
+    [
+     "GES uyumu",
+     "PV-Ready"
+    ],
+    [
+     "Belge",
+     "CE"
+    ]
+   ],
+   "gorseller": [
+    "img/urun-cift-fan-on.jpg",
+    "img/urun-cift-fan-yan.jpg",
+    "img/urun-cift-fan-acik.jpg"
+   ]
+  }
+ ],
+ "galeri": [
+  {
+   "img": "img/urun-cift-fan-on.jpg",
+   "kategori": "urun",
+   "baslik": "Çift fanlı ısı pompası"
+  },
+  {
+   "img": "img/urun-cift-fan-yan.jpg",
+   "kategori": "urun",
+   "baslik": "Çift fanlı ısı pompası yan"
+  },
+  {
+   "img": "img/urun-cift-fan-acik.jpg",
+   "kategori": "urun",
+   "baslik": "Çift fanlı ısı pompası açı"
+  },
+  {
+   "img": "img/urun-tek-fan-on.jpg",
+   "kategori": "urun",
+   "baslik": "Tek fanlı ısı pompası"
+  },
+  {
+   "img": "img/urun-tek-fan-yan.jpg",
+   "kategori": "urun",
+   "baslik": "Tek fanlı ısı pompası yan"
+  },
+  {
+   "img": "img/urun-tek-fan-arka.jpg",
+   "kategori": "urun",
+   "baslik": "Tek fanlı ısı pompası arka"
+  },
+  {
+   "img": "img/urun-arka-yan.jpg",
+   "kategori": "urun",
+   "baslik": "Isı pompası arka yan"
+  },
+  {
+   "img": "img/ic-yapi.jpg",
+   "kategori": "ic",
+   "baslik": "Isı pompası iç yapı"
+  },
+  {
+   "img": "img/ic-yapi-arka.jpg",
+   "kategori": "ic",
+   "baslik": "Isı pompası iç yapı arka"
+  },
+  {
+   "img": "img/servis.jpg",
+   "kategori": "ic",
+   "baslik": "Servis ve bakım"
+  },
+  {
+   "img": "img/tesis-poster-1.jpg",
+   "kategori": "tesis",
+   "baslik": "Üretim tesisi"
+  },
+  {
+   "img": "img/tesis-poster-2.jpg",
+   "kategori": "tesis",
+   "baslik": "Üretim tesisi havadan"
+  }
+ ]
+}
